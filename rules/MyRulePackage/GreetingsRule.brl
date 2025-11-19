@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.brl:ActionRule xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.brl="http://ilog.rules.studio/model/brl.ecore">
+  <name>GreetingsRule</name>
+  <uuid>43948e99-dde7-4db6-b91b-b0850a80d871</uuid>
+  <locale>en_US</locale>
+  <definition><![CDATA[ if  Gender is "M"
+ and Age is less than 20
+ then  print FirstName+" "+LastName+" is a male aged "+Age +" and is young";
+ 
+else print FirstName+" "+LastName+" is a male aged "+Age +" and is adult-old";
+ 
+ 
+
+]]></definition>
+</ilog.rules.studio.model.brl:ActionRule>

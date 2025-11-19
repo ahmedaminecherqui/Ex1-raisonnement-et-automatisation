@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.ruleflow:RuleFlow xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.ruleflow="http://ilog.rules.studio/model/ruleflow.ecore">
+  <name>GreetingsFlow</name>
+  <uuid>a84a4b88-f489-47f3-b821-c33a3d3a8663</uuid>
+  <locale>en_US</locale>
+  <categories>any</categories>
+  <rfModel>
+<Ruleflow xmlns="http://schemas.ilog.com/Rules/7.0/Ruleflow">
+  <Body>
+    <TaskList>
+      <StartTask Identifier="task_0"/>
+      <RuleTask ExecutionMode="Fastpath" ExitCriteria="None" Identifier="MyAction" Ordering="Default">
+        <RuleList>
+          <Rule Uuid="ce6b1ec9-1d93-4076-b928-edfdefaa8017"/>
+        </RuleList>
+      </RuleTask>
+      <StopTask Identifier="task_1"/>
+    </TaskList>
+    <NodeList>
+      <TaskNode Identifier="node_0" Task="task_0"/>
+      <TaskNode Identifier="node_1" Task="task_1"/>
+      <TaskNode Identifier="node_3" Task="MyAction"/>
+    </NodeList>
+    <TransitionList>
+      <Transition Identifier="transition_0" Source="node_0" Target="node_3"/>
+      <Transition Identifier="transition_1" Source="node_3" Target="node_1"/>
+    </TransitionList>
+  </Body>
+  <Resources>
+    <ResourceSet Locale="en_US">
+      <Data Name="node_3#height">40.0</Data>
+      <Data Name="node_0#name">node_0</Data>
+      <Data Name="node_1#name">node_2</Data>
+      <Data Name="node_3#y">-85.0</Data>
+      <Data Name="node_3#width">102.0</Data>
+      <Data Name="node_0#x">-175.0</Data>
+      <Data Name="node_0#y">-167.0</Data>
+      <Data Name="node_1#x">26.0</Data>
+      <Data Name="node_1#y">-166.0</Data>
+      <Data Name="node_3#x">-65.0</Data>
+    </ResourceSet>
+  </Resources>
+  <Properties/>
+</Ruleflow>
+</rfModel>
+</ilog.rules.studio.model.ruleflow:RuleFlow>
